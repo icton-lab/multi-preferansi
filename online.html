@@ -1,0 +1,106 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Preferansi</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/png" href="./icons/icon-192.png"><link rel="apple-touch-icon" href="./icons/icon-192.png"><meta name="theme-color" content="#174d3b"><style>*{box-sizing:border-box}[hidden]{display:none!important}:root{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;--felt:#174d3b;--panel:#19252d;--line:#40515d;--yellow:#ffeb00;--ink:#f8fafc;--blue:#38bdf8;--red:#ff6470}html{overflow-anchor:none;scrollbar-gutter:stable}body{color:var(--ink);background:#101c23;margin:0;font:16px system-ui,sans-serif}main{grid-template:"settings game controls"".game actions"1fr/172px minmax(0,1fr) 220px;align-items:start;gap:10px;max-width:1320px;margin:auto;padding:12px;display:grid}section,aside{min-width:0;margin:0}#settings,#controls,#actions{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px}#settings{flex-direction:column;grid-area:settings;gap:14px;display:flex}#settings label{flex-wrap:wrap;align-items:center;gap:7px;font-weight:600;display:flex}#settings input{width:18px;height:18px;accent-color:var(--yellow);margin:0}#controls{flex-wrap:wrap;grid-area:controls;align-items:center;gap:6px;display:flex}#controls button{flex:auto}#start{background:var(--yellow);color:#172026;border-color:var(--yellow)}#status{width:100%;color:var(--yellow);overflow-wrap:anywhere;min-height:30px;padding-top:6px;font-size:17px;font-weight:750}#error{color:#ffc8bd;white-space:pre-wrap;grid-column:1/-1;margin:0}#error:empty{display:none}button,select{font:inherit;color:#16242e;background:#f8fafc;border:1px solid #83939e;border-radius:7px;min-height:36px;padding:8px 10px;font-weight:600}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}#actions{flex-wrap:wrap;grid-area:actions;align-content:start;gap:5px;min-height:80px;max-height:420px;display:flex;overflow:auto}#actions button{min-height:36px;padding:6px 9px;font-size:15px}#game{background:var(--felt);border:1px solid #386b58;border-radius:14px;grid-area:game;min-width:0;min-height:560px;padding:10px}.opponents{grid-template-columns:1fr 1fr;gap:10px;display:grid}.player{background:#20343b;border:2px solid #0000;border-radius:8px;min-width:0;padding:8px}.player.active{border-color:var(--yellow);box-shadow:inset 0 0 12px #ffeb0044}.player h2:before{content:"▶";color:var(--yellow);visibility:hidden;flex:0 0 20px;font-size:20px;display:inline-block}.player.active h2:before{visibility:visible}.player.active h2{color:var(--yellow)}#p0.active h2:before{content:"▲"}.player h2{align-items:center;gap:7px;min-height:24px;margin:0 0 7px;font-size:16px;line-height:1.3;display:flex}.player-decision{color:var(--yellow);font-size:15px;font-weight:750}.trick-pile{white-space:nowrap;align-items:center;gap:7px;margin-left:auto;font-size:19px;font-weight:750;display:inline-flex}.pile-card{background:repeating-linear-gradient(45deg,#2458a6,#2458a6 3px,#3877c4 3px 6px);border:1px solid #e6eff8;border-radius:3px;width:23px;height:15px;display:inline-block;box-shadow:2px 2px #143f79}.cards{flex-wrap:wrap;justify-content:center;align-items:center;gap:4px;min-height:36px;display:flex}.card{color:#171c22;text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap;background:#fff;border:2px solid #0000;border-radius:6px;flex:none;justify-content:center;align-items:center;width:44px;min-width:0;height:62px;margin:0;padding:0;font-size:21px;font-weight:800;display:inline-flex;box-shadow:0 2px 3px #0003}.card.heart{color:#d51d32}.card.diamond{color:#175bc4}.card.club,.card.spade{color:#161616}.card.selected{border-color:var(--yellow);background:#fff8a6;box-shadow:0 0 0 2px #202b34}button.card:hover:not(:disabled){border-color:var(--yellow);transform:translateY(-2px)}.card.back{color:#0000;background:repeating-linear-gradient(45deg,#2255a2,#2255a2 3px,#3678c7 3px 6px);border:2px solid #d9e8ff}.opponents .player{min-height:90px}.opponents .cards{gap:2px;min-height:44px}.opponents .card{width:calc(10% - 1.8px);max-width:31px;height:44px;font-size:14px}#p0{min-height:108px}#p0 .cards{min-height:62px}#info{text-align:center;height:23px;color:var(--ink);white-space:nowrap;text-overflow:ellipsis;font-size:19px;font-weight:800;line-height:23px;overflow:hidden}#talon{gap:5px;height:55px;min-height:55px;font-size:16px;font-weight:700}#talon .card{width:30px;height:43px;font-size:15px}#firstMove{text-align:center;min-height:25px;color:var(--yellow);overflow-wrap:anywhere;font-size:16px;font-weight:750;line-height:25px}#trick{grid-template-rows:auto 65px;grid-template-columns:minmax(36px,1fr) minmax(0,360px) minmax(36px,1fr);place-items:center;max-width:620px;min-height:0;margin:0 auto 5px;display:grid;position:relative}#poolSheet{grid-area:1/2;align-self:center;width:100%;padding:0;position:relative}#poolSheet svg{width:100%;max-width:360px;height:auto;margin:auto;display:block;overflow:visible}#poolSheet text{font-variant-numeric:tabular-nums}.played-card{justify-content:center;align-items:center;display:flex}.played-1{grid-area:1/1}.played-2{grid-area:1/3}.played-0{grid-area:2/2}.score-key{flex-wrap:wrap;justify-content:center;gap:5px 12px;margin-top:3px;font-size:12px;font-weight:750;line-height:1.3;display:flex}.score-key .pool{color:#7dd3fc}.score-key .gora{color:#ffadb5}.score-key .whists{color:#f8fafc}table{border-collapse:collapse;text-align:center;width:100%}td,th{padding:6px}@media (width<=1050px){main{grid-template:"settings controls""game actions""game."1fr/minmax(0,1fr) 190px}#settings{flex-flow:wrap;align-items:center}}@media (width>=1051px) and (height<=760px){#trick{grid-template-columns:minmax(36px,1fr) minmax(0,320px) minmax(36px,1fr)}}@media (width<=650px){main{flex-direction:column;gap:5px;padding:5px;display:flex}#settings,#controls,#game,#actions{width:100%}#settings,#controls{gap:6px;padding:7px}#settings label{font-size:14px}#settings select,#controls button{min-height:32px;padding:5px 8px;font-size:14px}#status{min-height:22px;padding-top:0;font-size:15px}#game{border-radius:9px;min-height:0;padding:5px}.opponents{gap:5px}.opponents .player{min-height:70px;padding:4px}.player h2{gap:3px;font-size:14px}.player-decision{font-size:12px}.trick-pile{gap:4px;font-size:15px}.pile-card{width:16px;height:11px}.opponents .cards{gap:1px;min-height:30px}.opponents .card{border-width:1px;border-radius:3px;width:calc(10% - .9px);max-width:25px;height:29px;font-size:10px}#talon{height:42px;min-height:42px;font-size:14px}#talon .card{width:25px;height:35px;font-size:13px}#info{height:22px;font-size:17px;line-height:22px}#firstMove{min-height:23px;font-size:14px;line-height:23px}#trick{grid-template-rows:auto 45px;grid-template-columns:38px minmax(0,1fr) 38px;max-width:430px}.played-card .card{width:35px;height:44px;font-size:17px}#p0{min-height:82px;padding:5px}#p0 .cards{gap:2px;min-height:47px}#p0 .card{border-radius:4px;width:calc(10% - 1.8px);max-width:45px;height:47px;font-size:clamp(12px,4.2vw,20px)}#p0 .cards:has(.card:nth-child(11)) .card{width:calc(8.33333% - 1.83333px);font-size:clamp(11px,3.5vw,17px)}#actions{min-height:48px;max-height:145px;padding:7px}.score-key{font-size:11px}}#tableArea{--pool-size:clamp(220px,calc(100dvh - 334px),360px);grid-template-columns:minmax(0,1fr) var(--pool-size) minmax(0,1fr);grid-template-rows:auto;align-items:start;margin-top:5px;display:grid}#trick{grid-area:1/1/2/4;grid-template-columns:minmax(0,1fr) var(--pool-size) minmax(0,1fr);width:100%;max-width:none;margin:0 0 3px}#talon{z-index:1;grid-area:1/1/2/2;align-content:center;align-self:start;height:auto;min-height:50px;padding:3px 4px}#roundStatus{z-index:1;grid-area:1/3/2/4;align-self:start;min-width:0;padding:4px 5px}#info{white-space:normal;overflow-wrap:anywhere;height:auto;min-height:23px;line-height:1.3}#firstMove{min-height:24px;line-height:1.35}@media (width>=901px){#game{min-height:0}}@media (width<=900px){#tableArea{--pool-size:min(68%,360px);grid-template-rows:auto auto;grid-template-columns:1fr 1fr}#talon{grid-area:1/1/2/2}#roundStatus{grid-area:1/2/2/3}#trick{grid-area:2/1/3/3;grid-template-columns:minmax(36px,1fr) minmax(0,68%) minmax(36px,1fr)}}@media (width<=650px){#trick{grid-template-rows:auto 45px;grid-template-columns:38px minmax(0,1fr) 38px;justify-self:center;max-width:430px}#talon{min-height:42px;font-size:14px}#roundStatus{padding:2px}#info{font-size:16px;line-height:1.25}#firstMove{font-size:13px;line-height:1.3}}#pwaStatus{color:#7dd3fc;width:100%;font-size:13px;font-weight:600;line-height:1.35}#pwaStatus:empty{display:none}#installApp{color:#16242e;background:#f8fafc}.played-card.fly-in{animation:.2s ease-out both cardFly}.played-1{--fly-x:-90px;--fly-y:-100px}.played-2{--fly-x:90px;--fly-y:-100px}.played-0{--fly-x:0px;--fly-y:120px}@keyframes cardFly{0%{transform:translate(var(--fly-x),var(--fly-y));opacity:.5}to{opacity:1;transform:translate(0)}}@media (prefers-reduced-motion:reduce){.played-card.fly-in{animation:none}}#trick{grid-template-rows:72px 72px;grid-template-columns:repeat(3,64px);justify-content:center;min-height:144px}#poolDialog{color:#fff;background:#20343b;border:1px solid #83939e;border-radius:12px;width:min(390px,95vw);max-height:90dvh;padding:12px}#poolDialog::backdrop{background:#0009}#poolDialog #poolSheet{width:100%}#closeScore{width:100%;margin-top:10px}@media (width<=650px){#trick{grid-template-rows:52px 52px;grid-template-columns:repeat(3,48px);min-height:104px}}.card.club{color:#269b45}.card.spade{color:#161616}.card:not(.back){flex-direction:column;gap:0;line-height:1}.card-rank{font-size:1em;font-weight:750;line-height:1}.card-suit{font-family:Arial,Segoe UI Symbol,sans-serif;font-size:1.5em;line-height:1}.opponents .card-suit{font-size:1.65em}@media (width<=650px){.card-rank{font-size:.85em}.card-suit{font-size:1.35em}.opponents .card-suit{font-size:1.5em}}.contract-suit{vertical-align:-.08em;font-size:1.55em;font-weight:900;line-height:1;display:inline-block}.contract-suit.spade{color:#fff}.contract-suit.club{color:#4ade80}.contract-suit.diamond{color:#60a5fa}.contract-suit.heart{color:#ff5252}#netName{font:inherit;border:1px solid #83939e;border-radius:7px;width:100%;padding:12px}#netShareActions{flex-wrap:wrap;justify-content:center;gap:6px;margin:6px 0;display:flex}#netWhatsApp{color:#10251a;background:#25d366;border-color:#25d366}#netShareStatus{color:#a8c8bc;margin:5px 0;font-size:13px}#netShareStatus:empty{display:none}.player-name{text-overflow:ellipsis;white-space:nowrap;min-width:0;overflow:hidden}.player-decision,.trick-pile{flex-shrink:0}</style>  <script type="module" crossorigin src="./assets/online-Q0PdV0UI.js"></script>
+</head><body>
+<section id="onlineLobby" style="max-width:400px;margin:40px auto;padding:20px;text-align:center">
+    <h1 style="color:#4ade80">Preferansi Online</h1>
+    <p id="netRelays">Relays: 0/3</p>
+    <p id="netStatus">Create or join a table</p>
+    <label for="netName" style="display:block;text-align:left;margin:8px 0 4px">Your name</label>
+    <input id="netName" placeholder="Name or nickname" maxlength="48" autocomplete="nickname" required>
+    <button id="netCreate" style="width:100%;margin:6px 0">Create Table</button>
+    <input id="netCode" placeholder="Invitation link" style="width:100%;padding:12px;box-sizing:border-box">
+    <button id="netJoin" style="width:100%;margin:6px 0">Join Table</button>
+    <button id="netCopy" hidden>Share Invitation</button>
+    
+    <p id="netShareStatus" role="status"></p>
+    <div id="netSettings" hidden>
+        <p>Pool limit</p>
+        <select id="netPool">
+            <option>10</option>
+            <option>15</option>
+            <option selected>20</option>
+        </select>
+        <p><label><input type="checkbox" id="netTwoPass"> Two passes - Raspas</label></p>
+        <button id="netStart" disabled>Start Game</button>
+    </div>
+    <p id="netError" style="color:#fca5a5"></p>
+    <a href="./index.html" style="color:#86efac">Main Menu</a>
+</section>
+<main hidden><section id="settings">
+<label>Pool limit:
+<select id="poolLimit">
+<option value="10">10</option>
+<option value="15">15</option>
+<option value="20" selected>20</option>
+</select>
+</label>
+<label>
+<input type="checkbox" id="twoPassRaspas">
+Two passes - Raspas
+</label>
+</section>
+<aside id="controls"><button id="start">Start game</button><button id="pause" disabled>Pause bots</button><button id="finishSession" disabled>Finish session</button><button id="sound" type="button" aria-pressed="true" aria-label="Sound on">🔊 Sound</button><button id="installApp" type="button" hidden>Install app</button><button id="showScore" type="button" onclick="document.getElementById('poolDialog').showModal()">Score</button><span id="status" role="status">Ready</span><span id="pwaStatus" role="status"></span></aside><div id="game" hidden><div class="opponents"><section id="p1" class="player"></section><section id="p2" class="player"></section></div><section id="tableArea"><div id="talon" class="cards"></div><div id="roundStatus"><div id="info"></div><div id="firstMove" aria-live="polite"></div></div><div id="trick"></div></section><section id="p0" class="player"></section><section id="poolSheet" aria-label="Score sheet">
+<svg viewBox="0 0 370 370" role="img" aria-label="Pool, Gora and Whists">
+<rect x="5" y="5" width="360" height="360" rx="6" fill="#20343b" stroke="#a8bac4"/>
+<path d="M77 5 V293 H293 V5
+M106 5 V265 H264 V5
+M185 5 V158
+M166 204 L5 365
+M204 204 L365 365
+M5 185 H77
+M293 185 H365
+M185 293 V365"
+fill="none" stroke="#a8bac4" stroke-width="1.5"/>
+<g fill="#fffdf0" text-anchor="middle" font-size="22" font-weight="750">
+<text id="scoreName1" x="145" y="40" font-size="14">Player</text>
+<text id="scoreName2" x="225" y="40" font-size="14">Player</text>
+<text x="185" y="235" font-size="14">You</text>
+
+<text id="m1" fill="#ffadb5" x="145" y="140">0</text>
+<text id="m2" fill="#ffadb5" x="225" y="140">0</text>
+<text id="m0" fill="#ffadb5" x="185" y="257">0</text>
+
+<text id="pool1" fill="#7dd3fc" x="91" y="140">0</text>
+<text id="pool2" fill="#7dd3fc" x="279" y="140">0</text>
+<text id="pool0" fill="#7dd3fc" x="185" y="284">0</text>
+
+<text id="w12" x="40" y="95">0</text>
+<text id="w10" x="40" y="235">0</text>
+<text id="w21" x="330" y="95">0</text>
+<text id="w20" x="330" y="235">0</text>
+<text id="w01" x="110" y="335">0</text>
+<text id="w02" x="260" y="335">0</text>
+</g>
+<circle cx="185" cy="185" r="27"
+fill="#ffeb00" stroke="#ffeb00"/>
+<text id="poolTarget" x="185" y="192"
+fill="#172026" text-anchor="middle"
+font-size="24" font-weight="bold">20</text>
+</svg><div class="score-key"><span class="pool">Pool</span><span class="gora">Gora</span><span class="whists">Whists</span></div>
+</section><section hidden><h2>Score</h2><table><thead><tr><th>Player</th><th>Pool</th><th>Mountain</th><th>Whists</th><th>Tricks</th></tr></thead><tbody id="scores"></tbody></table></section><section hidden><h2>Actions</h2><div id="log"></div></section></div><section id="actions" hidden aria-label="Game actions"></section><p id="error" role="alert"></p></main><dialog id="poolDialog">
+<button id="closeScore" type="button"
+onclick="document.getElementById('poolDialog').close()">Close</button>
+</dialog>
+<div style="text-align:center;padding:10px 0;color:#a8c8bc">
+    <div style="font-size:22px;font-weight:800;color:#4ade80">
+        Preferansi
+    </div>
+    <div style="font-size:12px">
+        Exclusively for My Friends
+    </div>
+    <div style="font-size:11px;margin-top:4px">
+        by Shalx
+    </div>
+</div>
+</body></html>
+
+
+
+
+
+
+
+
+
+
+
+
