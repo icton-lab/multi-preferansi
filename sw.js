@@ -1,10 +1,10 @@
 'use strict';
 // Bump this version for every published change to the app shell or WASM.
-const VERSION = '20261220162250';
+const VERSION = '1.0-rc.3';
 const scope = new URL(self.registration.scope);
 const PREFIX = 'icton-multi-preferansi:' + scope.href + ':';
 const CACHE = PREFIX + VERSION;
-const assets = ["index.html","online.html","engine.wasm","wasm_exec.js","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","assets/online-Q0PdV0UI.js"];
+const assets = ["index.html","online.html","engine.wasm","wasm_exec.js","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","cards/10_of_clubs.svg","cards/10_of_diamonds.svg","cards/10_of_hearts.svg","cards/10_of_spades.svg","cards/7_of_clubs.svg","cards/7_of_diamonds.svg","cards/7_of_hearts.svg","cards/7_of_spades.svg","cards/8_of_clubs.svg","cards/8_of_diamonds.svg","cards/8_of_hearts.svg","cards/8_of_spades.svg","cards/9_of_clubs.svg","cards/9_of_diamonds.svg","cards/9_of_hearts.svg","cards/9_of_spades.svg","cards/ace_of_clubs.svg","cards/ace_of_diamonds.svg","cards/ace_of_hearts.svg","cards/ace_of_spades.svg","cards/jack_of_clubs.svg","cards/jack_of_diamonds.svg","cards/jack_of_hearts.svg","cards/jack_of_spades.svg","cards/king_of_clubs.svg","cards/king_of_diamonds.svg","cards/king_of_hearts.svg","cards/king_of_spades.svg","cards/queen_of_clubs.svg","cards/queen_of_diamonds.svg","cards/queen_of_hearts.svg","cards/queen_of_spades.svg","assets/online-DaZ9ZTny.js"];
 const urls = assets.map(path => new URL(path, scope).href);
 const shell = urls[0];
 const byPath = new Map(urls.map(url => [new URL(url).pathname, url]));
